@@ -1,4 +1,4 @@
-<a href="https://fhilo.io"><img src="https://raw.githubusercontent.com/Fhilo-ai/.github/65b244f8e155c0ef02a31f24681a0d688bfd4f67/profile/banner.svg" width="100%" alt="fhilo. Connecting human potential to the future of AI."></a>
+<a href="https://fhilo.io"><img src="https://raw.githubusercontent.com/Fhilo-ai/.github/f42d586c9c3e45ace0319839061917aae2123a3b/profile/banner.svg" width="100%" alt="Fhilo"></a>
 
 <p align="center">
   <a href="https://fhilo.io/research"><strong>Research publications</strong></a> &nbsp; · &nbsp;
@@ -37,4 +37,4 @@ Imagine a student using AI to turn interview notes into a report. A polished rep
 
 Share a project, ask for feedback or find people to join you at your next hackathon.
 
-<a href="https://chat.whatsapp.com/E1cnNCpyljW5hvbANsQMaD"><img src="https://raw.githubusercontent.com/Fhilo-ai/.github/65b244f8e155c0ef02a31f24681a0d688bfd4f67/profile/whatsapp.svg" width="252" alt="Join the WhatsApp community"></a>
+<a href="https://chat.whatsapp.com/E1cnNCpyljW5hvbANsQMaD"><img src="https://raw.githubusercontent.com/Fhilo-ai/.github/f42d586c9c3e45ace0319839061917aae2123a3b/profile/whatsapp.svg" width="236" alt="Join the WhatsApp community"></a>
